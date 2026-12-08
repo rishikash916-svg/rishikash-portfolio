@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rishikash S, B.Tech AI & Data Science student and aspiring AI developer from Tamil Nadu, India.">
+  <title>Rishikash S | AI & Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p>Loading</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">RS<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-fallback" id="heroFallback" hidden></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Tamil Nadu, India</p>
+        <h1 class="reveal">Hi, I'm <span class="gradient-text">Rishikash S</span></h1>
+        <p class="subtitle reveal">AI &amp; Data Science Student | Aspiring AI Developer</p>
+        <p class="description reveal">Passionate about Artificial Intelligence, software development, and creating innovative digital solutions.</p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="profile-card glass tilt reveal">
+          <div class="avatar" aria-hidden="true">RS</div>
+          <h3>Rishikash S</h3>
+          <p class="role">AI &amp; Data Science Student</p>
+          <p class="role-sub">Aspiring AI Developer | Web Developer</p>
+          <ul class="meta">
+            <li>Erode Sengunthar Engineering College</li>
+            <li>Tamil Nadu, India</li>
+          </ul>
+        </div>
+        <div class="about-text reveal">
+          <p>I am a B.Tech student in Artificial Intelligence and Data Science at Erode Sengunthar Engineering College. I am learning to build software that makes use of data and intelligent systems, and I enjoy working across the stack, from the interface a user sees to the logic behind it.</p>
+          <p>My interests include Artificial Intelligence, Machine Learning, web development, and 3D web design. I am most motivated by building applications that solve practical problems, and I am continuing to grow through coursework, personal projects, and hands-on practice.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <h2>Skills &amp; <span>Learning</span></h2>
+        <p>Technologies I am learning and working with. These reflect ongoing development, not expert-level mastery.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="glass skill-card tilt reveal">
+          <h3>Programming</h3>
+          <ul class="chips">
+            <li>C</li><li>Python</li><li>JavaScript</li>
+          </ul>
+        </article>
+        <article class="glass skill-card tilt reveal">
+          <h3>Web Development</h3>
+          <ul class="chips">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>EJS</li>
+          </ul>
+        </article>
+        <article class="glass skill-card tilt reveal">
+          <h3>Database</h3>
+          <ul class="chips">
+            <li>MongoDB</li><li>SQLite</li>
+          </ul>
+        </article>
+        <article class="glass skill-card tilt reveal">
+          <h3>AI &amp; Development</h3>
+          <ul class="chips">
+            <li>Artificial Intelligence</li><li>Machine Learning fundamentals</li><li>Flask</li><li>AI application development</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <h2>Selected <span>Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="glass project-card tilt reveal">
+          <div class="project-preview preview-mentora" aria-hidden="true">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <h3>MENTORA AI</h3>
+          <p class="project-desc">MENTORA AI is an AI-powered student learning and career guidance platform designed to help students explore career paths, assess skills, identify skill gaps, and improve their learning journey.</p>
+          <p class="label">Technologies</p>
+          <ul class="chips small">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Flask</li><li>SQLite</li>
+          </ul>
+          <p class="label">Key features</p>
+          <ul class="features">
+            <li>Career recommendation</li>
+            <li>Skill assessment</li>
+            <li>Skill gap analysis</li>
+            <li>Learning progress tracking</li>
+            <li>Student dashboard</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="btn btn-ghost small" data-placeholder="GitHub link: replace the href with your MENTORA AI repository URL">GitHub</a>
+            <a href="#" class="btn btn-primary small" data-placeholder="Live demo: replace the href with your deployed URL, or remove this button">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="glass project-card tilt reveal">
+          <div class="project-preview preview-tasks" aria-hidden="true">
+            <span class="bar"></span><span class="bar short"></span><span class="bar"></span>
+          </div>
+          <div class="status-row">
+            <h3>Student Task Management System</h3>
+            <span class="status">Minor project, in progress</span>
+          </div>
+          <p class="project-desc">A web application designed to help students organize, track, and manage their academic and personal tasks.</p>
+          <p class="label">Technologies</p>
+          <ul class="chips small">
+            <li>EJS</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li>
+          </ul>
+          <p class="label">Key features</p>
+          <ul class="features">
+            <li>User registration and login</li>
+            <li>Task creation and management</li>
+            <li>Task status tracking</li>
+            <li>Dashboard</li>
+            <li>Search and filtering</li>
+          </ul>
+          <div class="project-links">
+            <a href="#" class="btn btn-ghost small" data-placeholder="GitHub link: replace the href with your repository URL">GitHub</a>
+            <a href="#" class="btn btn-primary small" data-placeholder="Live demo: add a URL once deployed, or remove this button">Live Demo</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="section-head reveal">
+        <h2>Education</h2>
+      </div>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="glass timeline-card">
+            <h3>B.Tech in Artificial Intelligence and Data Science</h3>
+            <p class="school">Erode Sengunthar Engineering College</p>
+            <p class="muted">Tamil Nadu, India</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <h2>Get in <span>Touch</span></h2>
+        <p>Have a question, an idea, or an opportunity? Send me a message.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a class="glass contact-item tilt" href="mailto:your.email@example.com" data-placeholder="Replace your.email@example.com with your email address">
+            <span>Email</span> your.email@example.com
+          </a>
+          <a class="glass contact-item tilt" href="#" data-placeholder="Replace with your GitHub profile URL">
+            <span>GitHub</span> Your GitHub profile
+          </a>
+          <a class="glass contact-item tilt" href="#" data-placeholder="Replace with your LinkedIn profile URL">
+            <span>LinkedIn</span> Your LinkedIn profile
+          </a>
+        </div>
+        <form class="glass contact-form reveal" id="contactForm" novalidate>
+          <label>Name
+            <input type="text" name="name" id="name" required autocomplete="name">
+          </label>
+          <label>Email
+            <input type="email" name="email" id="email" required autocomplete="email">
+          </label>
+          <label>Message
+            <textarea name="message" id="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Rishikash S. Built with HTML, CSS, JavaScript, and Three.js.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
