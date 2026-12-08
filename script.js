@@ -1,7 +1,7 @@
 /* Rishikash S portfolio scripts */
 
 // Replace with your real email address. The contact form opens your mail app with the message filled in.
-const CONTACT_EMAIL = "your.email@example.com";
+const CONTACT_EMAIL = "rishikash916@gmail.com";
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
